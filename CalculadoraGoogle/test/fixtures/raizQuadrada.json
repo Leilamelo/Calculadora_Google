@@ -1,0 +1,14 @@
+[
+  {
+    "valor": 144,
+    "resultadoEsperado": 12
+  },
+  {
+    "valor": 400,
+    "resultadoEsperado": 20
+  },
+  {
+    "valor": 64,
+    "resultadoEsperado": 8
+  }
+]

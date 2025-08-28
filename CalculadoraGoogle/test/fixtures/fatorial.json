@@ -1,0 +1,20 @@
+[
+  {
+    "primeiroNum": 5,
+    "segundoNum": 3,
+    "operador": "*",
+    "resultadoEsperado": 30
+  },
+  {
+    "primeiroNum": 9,
+    "segundoNum": 8,
+    "operador": "+",
+    "resultadoEsperado": 40.329
+  },
+  {
+    "primeiroNum": 8,
+    "segundoNum": 6,
+    "operador": "+",
+    "resultadoEsperado": 728
+  }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "base": 2,
+        "expoente": 3,
+        "resultadoEsperado": 8
+    },
+    {
+        "base": 9,
+        "expoente": 3,
+        "resultadoEsperado": 729
+    },
+     {
+        "base": 12,
+        "expoente": 2,
+        "resultadoEsperado": 144
+    }
+]

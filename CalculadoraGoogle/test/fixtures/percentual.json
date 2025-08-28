@@ -1,0 +1,17 @@
+[
+  {
+    "valor": 399.50,
+    "percentual": 10,
+    "resultadoEsperado": 359.55
+  },
+  {
+    "valor": 130,
+    "percentual": 25,
+    "resultadoEsperado": 97.5
+  },
+  {
+    "valor": 50,
+    "percentual": 2.5,
+    "resultadoEsperado": 48.75
+  }
+]
